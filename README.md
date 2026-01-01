@@ -2,7 +2,7 @@
 
 Privacy Policy for AmraX
 
-AmraX, developed by Abdelali El Amrani (Amrania), respects user privacy.
+AmraX, developed by Amrania Labs, respects user privacy.
 
 1. Data Collection
 AmraX uses Google AdMob and Firebase Analytics. These services may collect anonymous identifiers and usage data to display ads and measure performance.
@@ -22,6 +22,6 @@ Users can opt out of personalized ads in:
 Settings → Google → Ads → Opt out of Ads Personalization.
 
 5. Contact
-For questions: support@amrania.com
+For questions: amranialabs@gmail.com
 
 Effective date: November 2025
